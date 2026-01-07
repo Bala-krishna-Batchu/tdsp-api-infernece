@@ -1,0 +1,28 @@
+# Mandatory parameters irrespective of deployment pattern
+TeamDetails:
+  TeamName: tdspds
+  PodName: tdspds # Jfrog path if other then repo name, pass exact name otherwise need to add repo name
+
+# Chargeback tags.
+CostTags:
+  cost-layer: sagemaker-endpoint
+  cost-misc: NA
+  cost-project: mlops-framework
+  cost-team: tdspds
+  cost-email: pooja.kangokar@toyota.com
+  app-id: APM0004570
+  app-name: Toyota Data Science Platform
+  blueprint-sources: NA
+  created-by-email: pooja.kangokar@toyota.com
+  program-name:  mlops
+  cost-bu: DATA
+  cost-model: tdsp-test
+
+Model:
+  ProjectName: model-registry
+  ModelName: customer-churn
+  ModelVersion: v4
+  ModelAlias: ''
+
+ModelMonitoring:
+  Enable: true
